@@ -18,3 +18,5 @@ Clean & Modern UI: A distraction-free, light-themed interface built for performa
 OS: Windows 10 or Windows 11 (64-bit)
 
 Storage: Less than 100 MB of free disk space
+Click the link for download or check the releases
+https://github.com/chohanshehrozkhan302/Py-Video-Downloader/releases/tag/v1.0
